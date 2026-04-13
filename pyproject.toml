@@ -9,7 +9,7 @@ description = "基于 DrissionPage 的浏览器请求拦截与路由库"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "xishandong", email = "xishandong@example.com"}
+    {name = "xishandong", email = "xishandong296@gmail.com"}
 ]
 keywords = ["drissionpage", "browser", "automation", "request", "intercept", "chromium"]
 classifiers = [

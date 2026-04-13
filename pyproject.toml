@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drission-router"
+version = "1.0.0"
+description = "基于 DrissionPage 的浏览器请求拦截与路由库"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["drissionpage", "browser", "automation", "request", "intercept", "chromium"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "DrissionPage>=4.0.0",
+    "loguru>=0.7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/drission-router"
+Repository = "https://github.com/yourusername/drission-router.git"
+Issues = "https://github.com/yourusername/drission-router/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["drission_router*"]

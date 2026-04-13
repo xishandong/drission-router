@@ -277,5 +277,5 @@ class DrissionRouter:
 
 
 __version__ = "1.0.0"
-__author__ = "Your Name"
+__author__ = "xishandong"
 __all__ = ["DrissionRouter", "DrissionRouterRequest", "ErrorReason"]
